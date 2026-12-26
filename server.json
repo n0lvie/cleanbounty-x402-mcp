@@ -1,7 +1,9 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.n0lvie/cleanbounty-x402-mcp",
-  "description": "Remote Streamable-HTTP MCP server, A2A agent, and x402 v1/v2 API on Base Mainnet USDC ($0.02-$0.04): x402 seller due-diligence audits, GitHub anti-scam checks, maintainer crypto bounties, and no-IL stablecoin DeFi yields.",
-  "version": "3.0.0",
+  "title": "CleanBounty & x402 Security Agent",
+  "description": "x402 Base USDC MCP: seller audits, domain & EVM wallet screening, crypto bounties & DeFi yields.",
+  "version": "4.0.0",
   "websiteUrl": "https://cleanbounty-x402.zxc-nolvie.workers.dev",
   "repository": {
     "url": "https://github.com/n0lvie/cleanbounty-x402-mcp",
@@ -9,16 +11,8 @@
   },
   "remotes": [
     {
-      "transportType": "streamable-http",
+      "type": "streamable-http",
       "url": "https://cleanbounty-x402.zxc-nolvie.workers.dev/mcp"
     }
-  ],
-  "payment": {
-    "protocol": "x402",
-    "versions": [1, 2],
-    "network": "eip155:8453",
-    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-    "symbol": "USDC",
-    "payTo": "0xa61c736741FA5A27f40e8F217a1B3a5C17DdA458"
-  }
+  ]
 }
